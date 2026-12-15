@@ -1,0 +1,12 @@
+.env
+.env.production
+.env.production.local
+.ssh/
+.idea/
+.vscode/
+**/target/
+**/node_modules/
+**/dist/
+**/coverage/
+**/.angular/
+*.log
